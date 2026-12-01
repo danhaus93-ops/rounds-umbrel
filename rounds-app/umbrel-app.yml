@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.1.0"
+version: "0.1.1"
 tagline: Daily AI study rounds with spaced repetition and auto-pulled, verified sources
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -23,4 +23,5 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  First release.
+  Fixes the iPhone home-screen icon: Umbrel's login no longer blocks the app icon and manifest.
+  After updating, remove the old home-screen icon and add Rounds again from Safari.

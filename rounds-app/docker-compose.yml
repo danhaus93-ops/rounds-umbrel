@@ -5,6 +5,9 @@ services:
     environment:
       APP_HOST: rounds-app_web_1
       APP_PORT: 8080
+      # Umbrel login stays on. iOS fetches the home-screen icon and manifest without your login cookie,
+      # so only those files (and the service worker) are let through; otherwise you get a plain-letter icon.
+      PROXY_AUTH_WHITELIST: "/manifest.webmanifest,/sw.js,/static/icons/*"
 
   web:
     # Update the tag and digest together on each release (the digest is in the Build image run summary).
