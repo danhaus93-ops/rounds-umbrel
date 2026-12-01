@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: rounds-app
+category: ai
+name: Rounds
+version: "0.1.0"
+tagline: Daily AI study rounds with spaced repetition and auto-pulled, verified sources
+icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
+description: >-
+  Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, PubMed Central open access,
+  arXiv abstracts) into study cards every night. Claude drafts each card and a second model
+  checks it against the source. Daily rounds use recall-first practice, FSRS spacing,
+  spot-the-error cases and an AI-graded exit ticket. Add your Claude API key in Settings.
+developer: Rounds
+website: https://github.com/danhaus93-ops/rounds
+submitter: Rounds
+submission: https://github.com/danhaus93-ops/rounds-umbrel
+repo: https://github.com/danhaus93-ops/rounds
+support: https://github.com/danhaus93-ops/rounds/issues
+port: 3893
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+dependencies: []
+releaseNotes: >-
+  First release.

@@ -1,0 +1,20 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: rounds-app_web_1
+      APP_PORT: 8080
+
+  web:
+    # Update the tag and digest together on each release (the digest is in the Build image run summary).
+    image: ghcr.io/danhaus93-ops/rounds:0.1.0@sha256:77e9e1cc07fcc6645d0ba05f57d5ffafa686987670f666e9d36c8e46fc4a1ca4
+    restart: on-failure
+    user: "1000:1000"
+    environment:
+      TZ: America/Chicago
+      ROUNDS_DATA_DIR: /data
+    volumes:
+      # data/ ships in this folder so umbrelOS creates it owned by uid 1000; without it Docker makes it root-owned
+      # and the app can't write its database.
+      - ${APP_DATA_DIR}/data:/data
