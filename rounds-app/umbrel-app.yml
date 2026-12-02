@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.2.2"
+version: "0.2.3"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,6 +27,6 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Today now fits on one iPhone screen, and the Start round button stays pinned just above the tab bar,
-  so you never have to scroll to start. Next unlock moved into the unit card, and the last-pull note is
-  one line and only shows when there's something new or to review.
+  Fixes the card checker. Claude Sonnet 5.5 rejected the way Rounds asked it to check cards, so every pulled
+  card was flagged as unchecked. Rounds now asks the way Sonnet 5.5 accepts, re-checks those cards on the next
+  pull (tap Pull now on Library to do it right away), and files pulled cards into the matching unit of your path.
