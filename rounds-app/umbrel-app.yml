@@ -2,10 +2,14 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.1.1"
-tagline: Daily AI study rounds with spaced repetition and auto-pulled, verified sources
+version: "0.2.0"
+tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
+  A six-level learning path from zero to clinical AI specialist. Start brand new or take a placement
+  check, then work through short lessons, study cards and unit checks; each pass unlocks the next unit.
+  Terms stay open the whole way.
+
   Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, PubMed Central open access,
   arXiv abstracts) into study cards every night. Claude drafts each card and a second model
   checks it against the source. Daily rounds use recall-first practice, FSRS spacing,
@@ -23,5 +27,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Fixes the iPhone home-screen icon: Umbrel's login no longer blocks the app icon and manifest.
-  After updating, remove the old home-screen icon and add Rounds again from Safari.
+  The learning path. Pick a start (brand new, or a placement check that skips what you know), then
+  work through six levels and 36 units. Each unit has a short lesson, study cards and an 80% unit check
+  that unlocks the next. Level 1 is fully written: 6 lessons, 80 cards and 7 cases. Terms stay open the
+  whole way, grouped by level. New Path tab, an Intensive pace (about 90 minutes a day), and Progress
+  and Library now follow the unit you're on. Your existing cards and reviews carry over.
