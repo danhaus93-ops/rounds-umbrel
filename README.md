@@ -12,7 +12,7 @@ The community app store for **Rounds**: daily AI study rounds with spaced repeti
 
 ## Ship an update
 
-1. Publish a release in the Rounds repo with a new tag, e.g. `v0.2.0`. **Build image** publishes `ghcr.io/danhaus93-ops/rounds:0.2.0` and puts its digest in the run summary.
+1. In the Rounds repo, bump `__version__` in `app/__init__.py` and push to `main`. **Build image** runs the tests, publishes `ghcr.io/danhaus93-ops/rounds:<version>` and puts its digest in the run summary.
 2. Here, bump `version` (and `releaseNotes`) in `rounds-app/umbrel-app.yml`, and the image tag and digest in `rounds-app/docker-compose.yml`.
 3. Push. Umbrel offers the update on its own.
 
