@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.2.0"
+version: "0.2.1"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
