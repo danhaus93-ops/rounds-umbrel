@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.2.3"
+version: "0.3.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -10,7 +10,7 @@ description: >-
   check, then work through short lessons, study cards and unit checks; each pass unlocks the next unit.
   Terms stay open the whole way.
 
-  Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, PubMed Central open access,
+  Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, OWASP, PubMed Central open access,
   arXiv abstracts) into study cards every night. Claude drafts each card and a second model
   checks it against the source. Daily rounds use recall-first practice, FSRS spacing,
   spot-the-error cases and an AI-graded exit ticket. Add your Claude API key in Settings.
@@ -27,6 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Fixes the card checker. Claude Sonnet 5.5 rejected the way Rounds asked it to check cards, so every pulled
-  card was flagged as unchecked. Rounds now asks the way Sonnet 5.5 accepts, re-checks those cards on the next
-  pull (tap Pull now on Library to do it right away), and files pulled cards into the matching unit of your path.
+  Level 2 (Using LLMs well) is now written out like Level 1: a lesson for every unit, 50 new idea cards and
+  9 spot-the-error cases on prompting, embeddings, RAG, fine-tuning, agents and LLM security. Every card links
+  the page it came from. The nightly pull now also reads the OWASP Top 10 for LLM Applications 2026, and Go
+  deeper has eight new Level 2 picks.
