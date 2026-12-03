@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.3.0"
+version: "0.4.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,7 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Level 2 (Using LLMs well) is now written out like Level 1: a lesson for every unit, 50 new idea cards and
-  9 spot-the-error cases on prompting, embeddings, RAG, fine-tuning, agents and LLM security. Every card links
-  the page it came from. The nightly pull now also reads the OWASP Top 10 for LLM Applications 2026, and Go
-  deeper has eight new Level 2 picks.
+  Level 3 (Measuring clinical AI) is now written out: a lesson for every unit, 57 new idea cards with worked
+  PPV and sensitivity problems, and 10 spot-the-error cases on confusion matrices, AUROC, thresholds and alert
+  fatigue, calibration, kappa, grading LLM output, and validation. Every card links the paper or page it came
+  from, and Go deeper has eight new Level 3 picks.

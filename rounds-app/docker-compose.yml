@@ -11,7 +11,7 @@ services:
 
   web:
     # Update the tag and digest together on each release (the digest is in the Build image run summary).
-    image: ghcr.io/danhaus93-ops/rounds:0.3.0@sha256:03cd15e9dae88073a84e7d524805a0dfb4afbad0c9d3fd1c9691aad7b587cdba
+    image: ghcr.io/danhaus93-ops/rounds:0.4.0@sha256:dbfa33ca3498686d61e26a28c6961d70033e6fd0709eac398d415d5f3fec4f8c
     restart: on-failure
     user: "1000:1000"
     environment:
