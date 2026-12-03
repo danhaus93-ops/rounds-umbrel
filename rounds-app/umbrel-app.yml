@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.8.0"
+version: "0.9.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,7 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  12 build labs, two with each of Levels 2–7. Each lab has its own screen with steps, what to hand in, a
-  done-when checklist and links. Mark a lab done with the link to your repo, and the Done screen points you
-  at the next one. Find them at the bottom of Path. Also new: Level 7, Evaluating generative AI, with its
-  six units and 30 terms. Its lessons and cards come next.
+  Level 7, Evaluating generative AI, is now written out, so all seven levels are complete: a lesson for
+  every unit, 69 idea cards and 12 spot-the-error cases on clinical LLM benchmarks (HealthBench, MedHELM),
+  rubrics and human raters, red-teaming, grading AI agents, statistics for evaluations, and evaluation after
+  launch. Every card links the page it came from, and Go deeper has eight new Level 7 picks.
