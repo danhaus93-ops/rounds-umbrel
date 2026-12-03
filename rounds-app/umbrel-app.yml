@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.5.0"
+version: "0.6.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,7 +27,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Level 4 (Clinical data and privacy) is now written out: a lesson for every unit, 66 new idea cards and 11
-  spot-the-error cases on EHR data and flowsheets, HL7 v2, FHIR and SMART, code systems and the ICD-10
-  switch, HIPAA, de-identification and synthetic data, dataset shift and feedback loops. Every card links
-  the page it came from, and Go deeper has eight new Level 4 picks.
+  Level 5 (Safety and regulation) is now written out, current as of December 2026: a lesson for every unit,
+  51 new idea cards and 10 spot-the-error cases on when software is a medical device, FDA's January 2026
+  decision support guidance, ONC's HTI-5 changes, NIST's AI risk frameworks, hospital AI governance and
+  incident reporting, automation bias, deskilling and bias. Every card links the page it came from, and Go
+  deeper has eight new Level 5 picks.
