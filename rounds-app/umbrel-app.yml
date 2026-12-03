@@ -2,13 +2,13 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.7.0"
+version: "0.8.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
-  A six-level learning path from zero to clinical AI specialist. Start brand new or take a placement
+  A seven-level learning path from zero to clinical AI specialist. Start brand new or take a placement
   check, then work through short lessons, study cards and unit checks; each pass unlocks the next unit.
-  Terms stay open the whole way.
+  Terms stay open the whole way, and 12 hands-on build labs open as you go.
 
   Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, OWASP, PubMed Central open access,
   arXiv abstracts) into study cards every night. Claude drafts each card and a second model
@@ -27,8 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Level 6 (Doing the job) is now written out, so all six levels are complete: a lesson for every unit, 55
-  new idea cards and 12 spot-the-error cases on rolling out AI on a unit, evaluating vendors and contracts,
-  measuring impact honestly, reading AI studies (TRIPOD+AI, CONSORT-AI, DECIDE-AI, spin), real deployment
-  case studies, and turning your portfolio into interview stories. Every card links the page it came from,
-  and Go deeper has eight new Level 6 picks.
+  12 build labs, two with each of Levels 2–7. Each lab has its own screen with steps, what to hand in, a
+  done-when checklist and links. Mark a lab done with the link to your repo, and the Done screen points you
+  at the next one. Find them at the bottom of Path. Also new: Level 7, Evaluating generative AI, with its
+  six units and 30 terms. Its lessons and cards come next.
