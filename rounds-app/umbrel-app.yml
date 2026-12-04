@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.9.1"
+version: "0.10.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,6 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Three free university AI courses now show up in Library on the units they fit: Andrew Ng's AI For Everyone
-  (Units 1.1 and 1.6), Harvard's CS50 Introduction to AI with Python (Unit 1.2) and MIT's Introduction to
-  Deep Learning (Unit 1.3). Level 7 reading no longer shows up early in Levels 1-3.
+  New: Courses. Harvard's CS50 Introduction to AI with Python now lives in Rounds under Path > Courses:
+  seven weeks with lecture and notes links, why each week matters, and projects to tick off. Tap "I watched
+  it" and that week's study cards (55 in all, adapted from CS50's notes) join your rounds a few at a time,
+  or tap Study now. Today shows which lecture is up next.
