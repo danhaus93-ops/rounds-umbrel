@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.9.0"
+version: "0.9.1"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,7 +27,6 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Level 7, Evaluating generative AI, is now written out, so all seven levels are complete: a lesson for
-  every unit, 69 idea cards and 12 spot-the-error cases on clinical LLM benchmarks (HealthBench, MedHELM),
-  rubrics and human raters, red-teaming, grading AI agents, statistics for evaluations, and evaluation after
-  launch. Every card links the page it came from, and Go deeper has eight new Level 7 picks.
+  Three free university AI courses now show up in Library on the units they fit: Andrew Ng's AI For Everyone
+  (Units 1.1 and 1.6), Harvard's CS50 Introduction to AI with Python (Unit 1.2) and MIT's Introduction to
+  Deep Learning (Unit 1.3). Level 7 reading no longer shows up early in Levels 1-3.
