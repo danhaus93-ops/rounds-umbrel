@@ -2,13 +2,14 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.11.0"
+version: "0.12.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
   A seven-level learning path from zero to clinical AI specialist. Start brand new or take a placement
   check, then work through short lessons, study cards and unit checks; each pass unlocks the next unit.
-  Terms stay open the whole way, and 12 hands-on build labs open as you go.
+  Terms stay open the whole way, 12 hands-on build labs open as you go, and mock interviews let you
+  practice for clinical AI roles with Claude grading your answers.
 
   Rounds turns trusted sources (NIST, FDA, NIH, HHS, HL7 FHIR, OWASP, PubMed Central open access,
   arXiv abstracts) into study cards every night. Claude drafts each card and a second model
@@ -27,7 +28,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  New: Backup and restore, under Settings. Rounds now keeps a copy of your progress on your server every
-  night and before every update, starting with this one. Download a backup any time (always named Rounds-
-  backup.sqlite, with your API key left out), restore from a file or an automatic copy, and export your
-  review history as a spreadsheet.
+  New: Mock interviews, under Progress. Pick a role (clinical AI evaluation, AI trainer for health, nursing
+  informatics or a mixed panel) and answer 3 or 5 real interview questions by typing or dictating. Claude
+  grades each answer the way a hiring panel would, shows you a stronger version in your own voice, and asks
+  a follow-up you can practice too. You can also paste in your own questions, like ones from a job posting.
+  Also fixed: restarting Rounds no longer makes extra pre-update backups that could crowd out the real one.
