@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.10.0"
+version: "0.11.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -27,7 +27,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  New: Courses. Harvard's CS50 Introduction to AI with Python now lives in Rounds under Path > Courses:
-  seven weeks with lecture and notes links, why each week matters, and projects to tick off. Tap "I watched
-  it" and that week's study cards (55 in all, adapted from CS50's notes) join your rounds a few at a time,
-  or tap Study now. Today shows which lecture is up next.
+  New: Backup and restore, under Settings. Rounds now keeps a copy of your progress on your server every
+  night and before every update, starting with this one. Download a backup any time (always named Rounds-
+  backup.sqlite, with your API key left out), restore from a file or an automatic copy, and export your
+  review history as a spreadsheet.
