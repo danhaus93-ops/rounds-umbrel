@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.12.0"
+version: "0.13.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -28,8 +28,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  New: Mock interviews, under Progress. Pick a role (clinical AI evaluation, AI trainer for health, nursing
-  informatics or a mixed panel) and answer 3 or 5 real interview questions by typing or dictating. Claude
-  grades each answer the way a hiring panel would, shows you a stronger version in your own voice, and asks
-  a follow-up you can practice too. You can also paste in your own questions, like ones from a job posting.
-  Also fixed: restarting Rounds no longer makes extra pre-update backups that could crowd out the real one.
+  New: Ask Claude about any card. After you see an answer in a round, a drill, a case or on a term's page,
+  tap Ask Claude about this. Pick a suggested question, like a simpler explanation, a clinical example or
+  how it comes up in an interview, or type your own. Claude answers from the card, its lesson and the card's
+  own source, shows a quote from the source when it has one, and tells you when an answer goes beyond it.
+  Save a good answer as a card and it comes up in your next round.
