@@ -2,7 +2,7 @@ manifestVersion: 1
 id: rounds-app
 category: ai
 name: Rounds
-version: "0.13.0"
+version: "0.14.0"
 tagline: A step-by-step path from zero to clinical AI specialist, with daily spaced-repetition rounds
 icon: https://raw.githubusercontent.com/danhaus93-ops/rounds-umbrel/main/rounds-app/icon.png
 description: >-
@@ -28,8 +28,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  New: Ask Claude about any card. After you see an answer in a round, a drill, a case or on a term's page,
-  tap Ask Claude about this. Pick a suggested question, like a simpler explanation, a clinical example or
-  how it comes up in an interview, or type your own. Claude answers from the card, its lesson and the card's
-  own source, shows a quote from the source when it has one, and tells you when an answer goes beyond it.
-  Save a good answer as a card and it comes up in your next round.
+  New: the nightly pull now follows your path. Each night it writes extra cards for the unit you're on and
+  the next one, from the pages those units already cite, and skips facts your cards already cover. Extra
+  cards show as +N extra on your unit, come after the unit's own cards, and never hold up a unit check. The
+  pull also reads three more license-checked sources: Google's Machine Learning Crash Course, Microsoft's AI
+  for Beginners courses, and the AHRQ, ONC and CDC websites. Needs your Claude key, like before.
