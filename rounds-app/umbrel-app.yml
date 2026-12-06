@@ -31,5 +31,5 @@ releaseNotes: >-
   New: the nightly pull now follows your path. Each night it writes extra cards for the unit you're on and
   the next one, from the pages those units already cite, and skips facts your cards already cover. Extra
   cards show as +N extra on your unit, come after the unit's own cards, and never hold up a unit check. The
-  pull also reads three more license-checked sources: Google's Machine Learning Crash Course, Microsoft's AI
-  for Beginners courses, and the AHRQ, ONC and CDC websites. Needs your Claude key, like before.
+  pull also reads more license-checked sources: Google's Machine Learning Crash Course, Microsoft's AI for
+  Beginners courses, and the AHRQ, ONC and CDC websites. Needs your Claude key, like before.
